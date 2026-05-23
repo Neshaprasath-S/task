@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h2>Result {{ result }}</h2>
+    <h2>Name : {{ name }}</h2>
+    <h2>Roll No : {{ rollno }}</h2>
+    <table>
+        
+       <thead>
+            <tr>
+                <th>Subject</th>
+                <th>Mark</th>
+            </tr>
+        </thead>
+        
+        <tbody>
+            {% for mark in marks %}
+            <tr>
+              <td>{{ mark.subject_name.subject_name }}</td>
+<td>{{ mark.subject_mark }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+{% endblock %}  
+               
+  
